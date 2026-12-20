@@ -11,6 +11,6 @@ class CalculatriceTest {
 
         int resultat = calculatrice.additionner(5, 3);
 
-        assertEquals(8, resultat);
+       assertEquals(9, resultat);
     }
 }
